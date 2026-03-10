@@ -1,0 +1,42 @@
+{
+  "scraper-mbu-1.py": {
+    "originalFile": "scraper.py",
+    "description": "b4 refactor",
+    "timestamp": "2026-03-10T04:28:17.624Z"
+  },
+  "scraper-mbu-2.py": {
+    "originalFile": "scraper.py",
+    "description": "kedua",
+    "timestamp": "2026-03-10T04:32:04.042Z"
+  },
+  "sample_data-mbu-1.json": {
+    "originalFile": "sample_data.json",
+    "description": "bf refac",
+    "timestamp": "2026-03-10T04:39:34.411Z"
+  },
+  "scraper-mbu-3.py": {
+    "originalFile": "scraper.py",
+    "description": "w b4 refac",
+    "timestamp": "2026-03-10T04:39:46.303Z"
+  },
+  "scraper-mbu-4.py": {
+    "originalFile": "scraper.py",
+    "description": "w tp ngaco",
+    "timestamp": "2026-03-10T04:57:33.402Z"
+  },
+  "data_wordpress-mbu-1.json": {
+    "originalFile": "data_wordpress.json",
+    "description": "data clean awal",
+    "timestamp": "2026-03-10T05:15:44.407Z"
+  },
+  "scraper-mbu-5.py": {
+    "originalFile": "scraper.py",
+    "description": "b4 pake chatgpt",
+    "timestamp": "2026-03-10T05:22:53.742Z"
+  },
+  "data_wordpress-mbu-2.json": {
+    "originalFile": "data_wordpress.json",
+    "description": "b4 pake chatgpt",
+    "timestamp": "2026-03-10T05:22:53.760Z"
+  }
+}
